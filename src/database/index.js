@@ -6,7 +6,7 @@ const configOptions = {
 };
 
 const connectToDB = async () => {
-    const connectionUrl = 'mongodb+srv://himeshchordia21:hims82134@cluster0.nbxpwv2.mongodb.net/'
+    const connectionUrl = process.env.MONGODB_URI
 
     mongoose
         .connect(connectionUrl, configOptions)
